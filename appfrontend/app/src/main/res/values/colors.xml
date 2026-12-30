@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="monolith_bg">#F5F6F8</color>
+    <color name="surface_base">#FFFFFF</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+    <color name="surface_container_low">#F8F9FA</color>
+    <color name="surface_container">#F3F4F6</color>
+    <color name="surface_container_high">#E5E7EB</color>
+    
+
+    <color name="primary">#2F80ED</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#E8F0FE</color>
+    
+
+    <color name="secondary">#1F4E8C</color>
+    <color name="secondary_container">#144684</color>
+    <color name="on_secondary_container">#8eb6fb</color>
+    
+
+    <color name="tertiary">#FFD700</color>
+    <color name="tertiary_container">#c9a900</color>
+    <color name="error">#ffb4ab</color>
+    <color name="error_container">#93000a</color>
+    
+
+    <color name="on_surface">#1A1C1E</color>
+    <color name="on_surface_variant">#535F70</color>
+    <color name="outline">#74777F</color>
+    <color name="outline_variant">#C4C6D0</color>
+    
+
+    <color name="nav_active_tint">#3ECFA0</color>
+    <color name="nav_active_circle">#163124</color>
+
+    <!-- Additional theme colors - Light mode -->
+    <color name="topbar_bg">#B30D1117</color>
+    <color name="divider_color">#332F80ED</color>
+    <color name="attachment_pill_bg">#1A2F80ED</color>
+    <color name="attachment_pill_stroke">#4D2F80ED</color>
+    <color name="input_pill_stroke">#4D414753</color>
+    <color name="approval_card_bg">#1A2F80ED</color>
+    <color name="approval_card_stroke">#4D2F80ED</color>
+    <color name="nav_floating_bg">#1C2130</color>
+    <color name="nav_floating_border">#2A3244</color>
+    <color name="nav_active_circle_dark">#17382A</color>
+    <color name="chat_message_secondary_text">#888888</color>
+    <color name="icon_dark">#6A6A6A</color>
+    <color name="icon_stroke">#000000</color>
+
+    <!-- Drawer colors - Light mode -->
+    <color name="drawer_background">@color/surface_base</color>
+    <color name="drawer_text">#FFFFFF</color>
+    <color name="drawer_divider">@color/outline_variant</color>
+    <color name="drawer_secondary_text">@color/on_surface_variant</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
